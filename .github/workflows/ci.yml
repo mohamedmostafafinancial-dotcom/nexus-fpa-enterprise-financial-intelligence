@@ -1,0 +1,15 @@
+name: NEXUS FP&A CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: rebuild database from raw extracts
+        run: python src/parse_statements.py && python src/validate.py && python src/build_db.py && python src/analysis.py
+      - name: acceptance tests
+        run: python -m pytest tests/ -q

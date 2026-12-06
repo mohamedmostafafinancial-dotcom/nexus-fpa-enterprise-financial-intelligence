@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NEXUS FP&A - Almarai (2280) Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+ body{font-family:system-ui,Arial;margin:0;background:#0f1b2d;color:#e8eef7}
+ header{padding:16px 24px;background:#1f3864;display:flex;justify-content:space-between;align-items:center}
+ h1{font-size:18px;margin:0}
+ .tag{font-size:11px;background:#2e5aa8;padding:3px 8px;border-radius:8px}
+ main{padding:24px}
+ .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+ .card{background:#182a44;border-radius:10px;padding:14px}
+ .k{font-size:12px;color:#9db3d4}
+ .v{font-size:20px;font-weight:600;margin-top:4px}
+ .c{font-size:10px;margin-top:4px;color:#7f95b8}
+ table{width:100%;border-collapse:collapse;margin-top:24px;font-size:13px}
+ td,th{padding:6px 8px;border-bottom:1px solid #24385c;text-align:right}
+ td:first-child,th:first-child{text-align:left}
+ .note{margin-top:20px;font-size:12px;color:#9db3d4;max-width:900px}
+ select{margin-left:8px}
+</style>
+</head>
+<body>
+<header><h1>NEXUS FP&A &mdash; Almarai (Tadawul 2280)</h1><span class="tag">ACTUAL data, source-traceable</span></header>
+<main>
+<label>Period <select id="per"><option>FY2025</option><option>FY2024</option><option>FY2023</option><option>FY2022</option><option>FY2021</option></select></label>
+<div class="grid" id="cards"></div>
+<table id="tbl"><thead><tr><th>Account</th><th>Value (SAR '000)</th><th>Verification</th><th>Source</th></tr></thead><tbody></tbody></table>
+<p class="note">Independent analysis by Mohamed Mostafa Financial Consulting of Almarai's published public data only.
+No engagement with Almarai exists or is claimed. Every figure resolves to its source document via /api/trace/{account}.
+Forward-looking content elsewhere in this project is classified FORECAST or MANAGEMENT ASSUMPTION, never ACTUAL.</p>
+</main>
+<script>
+const CARDS=[["revenue","Revenue","IS"],["gross_profit","Gross profit","IS"],["operating_profit","Operating profit","IS"],
+["profit_for_year","Net income","IS"],["total_assets","Total assets","BS"],["total_equity","Equity","BS"],
+["cfo","Operating cash flow","CF"],["cash_and_equivalents","Cash","BS"]];
+async function load(){
+ const per=document.getElementById('per').value;
+ const d=await (await fetch(`/api/figures?period=${per}`)).json();
+ const F=d.figures;
+ const cards=document.getElementById('cards');cards.innerHTML='';
+ for(const [canon,label] of CARDS){
+  const f=F.filter(x=>x.account_canonical===canon&&(x.statement==='IS'?x.part==='P&L':true));
+  const v=f.reduce((a,b)=>a+b.value_sar_000,0);
+  const src=f.length?f[0].source_doc:'';
+  const ver=f.length?f[0].verification_status:'UNAVAILABLE';
+  cards.innerHTML+=`<div class="card"><div class="k">${label}</div><div class="v">${f.length?v.toLocaleString():'n/a'}</div><div class="c">${ver} &middot; ${src}</div></div>`;
+ }
+ const tb=document.querySelector('#tbl tbody');tb.innerHTML='';
+ for(const f of F.filter(x=>x.part!=='OCI').slice(0,120)){
+  tb.innerHTML+=`<tr><td>${f.account_label}</td><td>${Number(f.value_sar_000).toLocaleString()}</td><td>${f.verification_status}</td><td>${f.source_doc}</td></tr>`;
+ }
+}
+document.getElementById('per').onchange=load;load();
+</script>
+</body>
+</html>

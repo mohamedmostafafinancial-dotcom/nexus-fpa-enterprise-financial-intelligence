@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+openpyxl
+reportlab
+python-pptx
+pytest
+httpx
