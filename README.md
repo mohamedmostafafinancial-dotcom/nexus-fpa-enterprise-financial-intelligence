@@ -26,6 +26,9 @@ Real-client financial planning, analysis & transformation platform built on the
 
 ## Status
 
-v0.1 — client selection complete; data collection in progress. See
-`CLIENT_SELECTION_REPORT.md` and `reports/` for honest status. Nothing here is yet a
-finished deliverable.
+v0.8 — delivery-complete for phase 1: all 21 charter deliverables exist in `reports/`,
+6/6 acceptance tests pass (`pytest tests/`), QC and delivery reports are at repo root.
+Not tagged v1.0.0: full-platform acceptance criteria (React/TypeScript frontend,
+RBAC, MFA, multi-company) are not yet met — the current UI is a working dashboard
+served by the API. Docker build untested in this environment; CI exercises the same
+steps on push. See `FINAL_QUALITY_CONTROL_REPORT.md` and `FINAL_DELIVERY_REPORT.md`.
