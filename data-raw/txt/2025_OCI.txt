@@ -1,0 +1,79 @@
+ Overview           Leadership Perspectives          Strategy and Performance   Sustainability at Almarai    Corporate Governance      Financial Statements         Supplementary Information
+
+
+
+
+Consolidated Statement of Comprehensive Income
+                                                                                                                                                      For the year ended
+
+                                                                                                                      Notes                  31 December 2025              31 December 2024
+                                                                                                                                                      X '000                         X '000
+
+      Profit for the Year                                                                                                                          2,456,673                      2,313,667
+      Items that will not be reclassified to profit or loss:
+      Actuarial Loss on Employee Retirement Benefits                                                                  23                             (31,832)                      (58,915)
+      Items that are or may be reclassified subsequently to profit or loss:
+      Foreign Currency Translation Differences                                                                                                        39,365                       (181,226)
+      Movement in Fair Value on Cash Flow Hedges                                                                                                      217,261                     (187,955)
+      Settlement of Cash Flow Hedges Transferred to Profit or Loss                                                                                   (11,961)                      (15,478)
+      Other Comprehensive Income/(Loss) for the year, net of Income Tax                                                                              212,833                      (443,574)
+      Total Comprehensive Income for the year                                                                                                      2,669,506                     1,870,093
+
+      Total Comprehensive Income for the year Attributable to:
+      Shareholders of the Company                                                                                                                  2,669,501                      1,868,461
+      Non-Controlling Interests                                                                                                                            5                          1,632
+                                                                                                                                                   2,669,506                     1,870,093
+
+
+
+The accompanying notes form an integral part of these Consolidated Financial Statements, which have been authorised for issue by the Board of Directors on behalf of the Shareholders and
+signed on its behalf by:
+
+Danko Maras                                            Fawaz Bin Mohammed Aljasser                  HH Prince Naif Bin Sultan Bin Mohammed Bin Saud Al Kabeer
+Chief Financial Officer                                Chief Executive Officer                      Chairman
+
+
+
+
+160      Consolidated Statement of Comprehensive Income                                                                                          Integrated Annual Report 2025
+ Overview            Leadership Perspectives        Strategy and Performance    Sustainability at Almarai       Corporate Governance          Financial Statements             Supplementary Information
+
+
+
+
+Consolidated Statement of Changes in Equity
+                                                                       Share      Statutory         Treasury          Other        Retained       Equity Attributable to   Non-Controlling   Total Equity
+                                                                      Capital      Reserve           Shares        Reserves        Earnings             Equity Holders           Interest
+                                                                      X '000        X '000            X '000         X '000          X '000                      X '000           X '000          X '000
+
+      Balance at 1 January 2025                                   10,000,000     2,966,165         (538,024)      (1,311,377)      7,673,972               18,790,736                 396     18,791,132
+      Profit for the year                                                  –             –                  –              –      2,456,093                  2,456,093                580     2,456,673
+      Other Comprehensive Income/(Loss) for the year                       –             –                  –       245,240            (31,832)                213,408              (575)       212,833
+      Total Comprehensive Income                                           –             –                  –       245,240        2,424,261                 2,669,501                  5     2,669,506
+      Settlement of Cash Flow Hedges transferred to Inventory/             –             –                  –         13,714                 –                   13,714                 –         13,714
+      Property, Plant and Equipment
+      Directors' Remuneration                                              –             –                  –              –           (7,390)                  (7,390)                 –        (7,390)
+      Transactions with Owners in their Capacity as
+      Owners
+
+      Dividend Declared X 1 per Share                                      –             –                  –              –       (989,366)                 (989,366)                  –     (989,366)
+
+      Share Based Payment Transactions                                     –             –                  –        40,025                  –                  40,025                  –        40,025
+      Settlement of Treasury Shares                                        –             –            28,361        (21,201)             3,100                  10,260                  –         10,260
+      Transactions with Non-Controlling Interests                          –             –                  –              –                 –                        –             (645)          (645)
+      Balance at 31 December 2025                                10,000,000      2,966,165        (509,663)      (1,033,599)      9,104,577               20,527,480                (244)    20,527,236
+
+
+
+The accompanying notes form an integral part of these Consolidated Financial Statements, which have been authorised for issue by the Board of Directors on behalf of the
+Shareholders and signed on its behalf by:
+
+
+Danko Maras                                         Fawaz Bin Mohammed Aljasser                     HH Prince Naif Bin Sultan Bin Mohammed Bin Saud Al Kabeer
+Chief Financial Officer                             Chief Executive Officer                         Chairman
+
+
+
+
+161       Consolidated Statement of Changes in Equity                                                                                                    Integrated Annual Report 2025
+

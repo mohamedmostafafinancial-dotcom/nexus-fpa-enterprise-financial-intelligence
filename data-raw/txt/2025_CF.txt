@@ -1,0 +1,71 @@
+ Overview            Leadership Perspectives         Strategy and Performance   Sustainability at Almarai   Corporate Governance   Financial Statements        Supplementary Information
+
+
+
+
+Consolidated Statement of Cash Flows
+                                                                                                                                                 For the year ended
+
+                                                                                                                     Notes              31 December 2025              31 December 2024
+                                                                                                                                                 X '000                         X '000
+
+      CASH FLOWS FROM OPERATING ACTIVITIES
+      Profit for the year                                                                                                                      2,456,673                     2,313,667
+      Adjustments for non-cash items:
+      Depreciation of Property, Plant and Equipment                                                                  7                         1,663,880                     1,688,316
+      Amortisation of Long-term Prepayments                                                                          8                           34,053                        27,262
+      Depreciation of Right-of-Use Assets                                                                            9                          125,446                        117,990
+      Amortisation of Intangible Assets                                                                              10                          45,389                        39,970
+      Depreciation of Biological Assets                                                                              11                         635,250                       566,338
+      Loss arising from Changes in Fair Value less Cost to Sell of Crops                                                                         14,888                         12,218
+      Provision for Employee Retirement Benefits                                                                     23                         222,699                        182,398
+      Allowance for Inventories and Trade Receivables                                                                14, 15                       70,313                       185,866
+      Share Based Payment Expense                                                                                                                40,025                         37,163
+      Finance Cost, net                                                                                              31                         463,346                       530,260
+      Other Expenses, net                                                                                            30                           14,813                        63,166
+      Share of Results of Associate                                                                                  12                            1,222                         1,774
+      Zakat                                                                                                          25                          86,831                        105,326
+      Income Tax                                                                                                     24, 25                       52,190                       44,334
+                                                                                                                                              5,927,018                     5,916,048
+
+
+
+
+163       Consolidated Statement of Cash Flows                                                                                              Integrated Annual Report 2025
+ Overview           Leadership Perspectives         Strategy and Performance   Sustainability at Almarai   Corporate Governance   Financial Statements        Supplementary Information
+
+
+
+
+                                                                                                                                                For the year ended
+
+                                                                                                                    Notes              31 December 2025              31 December 2024
+                                                                                                                                                X '000                         X '000
+
+      Changes in Working Capital:
+      Inventories                                                                                                                             (312,092)                        348,415
+      Biological Assets                                                                                                                        (33,032)                         (11,161)
+      Trade Receivables, Prepayments and Other Receivables                                                                                     (112,054)                        11,740
+      Trade and Other Payables                                                                                                                 266,588                        (143,111)
+      Cash (Used in)/From Working Capital                                                                                                     (190,590)                       205,883
+      Employee Retirement Benefits Paid                                                                             23                          (79,316)                      (70,501)
+      Zakat and Income Tax Paid                                                                                     24, 25                    (194,322)                       (22,948)
+      Net Cash From Operating Activities                                                                                                      5,462,790                     6,028,482
+      CASH FLOWS FROM INVESTING ACTIVITIES
+      Acquisition of Subsidiary, Net of Cash Acquired                                                                                        (1,010,094)                             –
+      Redemption of Time Deposit                                                                                                                     –                       1,876,250
+      Additions in Long-term Prepayments                                                                            8                            (1,176)                      (27,500)
+      Proceeds from Sale of Equity Investment                                                                       12                           99,242                              –
+      Purchase of Warehouse Facilities                                                                              1                                –                       (187,870)
+      Additions to Property, Plant and Equipment                                                                                             (4,345,155)                    (3,573,721)
+      Proceeds from the Disposal of Property, Plant and Equipment                                                                                66,119                        137,383
+      Additions to Intangible Assets                                                                                10                         (39,678)                       (60,504)
+      Additions to Biological Assets                                                                                                         (1,041,703)                    (1,072,814)
+      Proceeds from the Disposal of Biological Assets                                                                                           306,417                        287,126
+      Net Cash Used in Investing Activities                                                                                                 (5,966,028)                    (2,621,650)
+
+
+
+
+164      Consolidated Statement of Cash Flows                                                                                              Integrated Annual Report 2025
+

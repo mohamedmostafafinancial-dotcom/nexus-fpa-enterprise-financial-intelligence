@@ -1,0 +1,130 @@
+                                   01 At a Glance | 02 Strategic Review | 03 Governance | 04 Financial Statements
+
+
+
+
+Consolidated Statement of Cash Flows
+For the year ended 31 December 2022
+
+                                                                                                                  31 December 2022 31 December 2021
+                                                                                                      Notes               SAR ‘000        SAR ‘000
+CASH FLOWS FROM OPERATING ACTIVITIES
+Profit for the Year                                                                                                         1,778,138                1,579,436
+Adjustments for non-cash items:
+ Depreciation of Property, Plant and Equipment                                                                7             1,752,245               1,608,569
+ Amortisation of Long-term Prepayments                                                                       8                 27,262                    27,262
+ Depreciation of Right-of-Use Assets                                                                         9                105,557                  102,737
+ Amortisation of Intangible Assets                                                                          10                 47,385                   66,476
+ Depreciation of Biological Assets                                                                           11              480,494                  360,241
+ Gain arising from Changes in Fair Value less Cost to Sell of Crops                                                          (26,540)                   (2,477)
+ Provision for Employee Retirement Benefits                                                                22                 120,014                    117,115
+ Provision for Inventories and Trade Receivables                                                         14,15                192,519                    16,370
+ Share Based Payment Expense                                                                                                   12,274                   20,370
+ Finance Cost, net                                                                                         30                 428,119                 346,063
+ Other Expenses, net                                                                                                          153,656                   85,863
+ Share of Results of Associate                                                                              12                   (716)                       941
+ Zakat                                                                                                      24                 62,600                   77,080
+ Income Tax                                                                                              23,24                   8,191                    11,334
+                                                                                                                            5,141,198               4,417,380
+Changes in Working Capital:
+  Inventories                                                                                                             (1,103,277)                   349,458
+  Biological Assets                                                                                                           (9,009)                   (28,305)
+  Trade Receivables, Prepayments and Other Receivables                                                                      (218,589)                   (67,376)
+  Trade and Other Payables                                                                                                    412,038                    358,167
+
+Employee Retirement Benefits Paid                                                                          22               (62,090)                 (79,570)
+Zakat and Income Tax Paid                                                                                  24              (330,922)                 (34,749)
+Net Cash Generated from Operating Activities                                                                               3,829,349                4,915,005
+CASH FLOWS FROM INVESTING ACTIVITIES
+Acquisition of Subsidiary                                                                                   13                (68,595)                        -
+Proceeds from Sale of Equity Investment                                                                     12                  32,883                  80,938
+Purchase of Manufacturing Facility                                                                                                   -               (219,369)
+Dividend from Equity Investment                                                                            29                      300                     300
+Additions to Property, Plant and Equipment                                                                                 (1,300,535)             (1,087,816)
+Proceeds from the Disposal of Property, Plant and Equipment                                                                    43,894                   40,304
+Additions to Intangible Assets                                                                              10                (33,339)                 (57,175)
+Additions to Biological Assets                                                                                              (889,409)               (822,094)
+Proceeds from the Disposal of Biological Assets                                                                                227,521                 250,665
+Net Cash Used in Investing Activities                                                                                     (1,987,280)              (1,814,247)
+CASH FLOWS FROM FINANCING ACTIVITIES
+Proceeds from Loans and Borrowings                                                                                        16,232,882                10,659,617
+Repayment of Loans and Borrowings                                                                                        (16,311,883)             (12,129,264)
+Purchase of Additional Stake in a Subsidiary                                                                 1             (250,000)                  (150,000)
+Finance Cost Paid                                                                                                           (431,810)                (342,446)
+Dividend Paid                                                                                              39               (979,566)                 (978,187)
+Settlement of Treasury Shares                                                                                                     5,546                   29,147
+Transactions with Non-Controlling Interests                                                                                       (616)                  (6,407)
+Principal Element of Lease Payments                                                                                          (107,318)                 (86,765)
+Interest Element of Lease Payments                                                                                            (13,506)                  (14,369)
+Directors’ Remuneration                                                                                                         (4,865)                  (5,087)
+Net Cash Used in Financing Activities                                                                                     (1,861,136)              (3,023,761)
+Net Change in Cash and Cash Equivalents                                                                                       (19,067)                    76,997
+Cash and Cash Equivalents at 1 January                                                                                         580,913                   503,510
+Effect of Movements in Exchange Rates on Cash and Cash Equivalents                                                            (14,930)                       406
+Cash and Cash Equivalents at 31 December                                                                   16                  546,916                  580,913
+The accompanying notes 1 to 42 form an integral part of these Consolidated Financial Statements, which have been authorised for issue by the Board of
+Directors on behalf of the Shareholders and signed on its behalf by:
+
+
+Danko Maras                                           Abdullah Al Bader                                    HH Prince Naif Bin Sultan Bin Mohammed
+Chief Financial Officer                               Chief Executive Officer                              Bin Saud Al Kabeer
+                                                                                                           Chairman
+
+
+                                                                                                                                                                   135
+Almarai® Annual Report 2022
+
+
+
+
+      Notes to the Consolidated Financial Statements
+      For the year ended 31 December 2022
+
+
+
+      1. THE COMPANY, ITS SUBSIDIARIES AND ITS BUSINESS DESCRIPTION
+      Almarai Company (the “Company”) is a Saudi Joint Stock Company, which was converted from a limited liability company to
+      a joint stock company on 2 Rajab 1426 A.H. (8 August 2005). The Company initially commenced trading on 19 Dul Hijjah 1411 A.H.
+      (1 July 1991) and operates under Commercial Registration No. 1010084223. Prior to the consolidation of activities in 1991, the core
+      business was trading between 1977 and 1991 under the Almarai brand name.
+
+      The Company’s Head Office is located at Exit 7, North Ring Road, Al Izdihar District, P.O. Box 8524, Riyadh 11492, Kingdom of
+      Saudi Arabia (“Saudi Arabia”).
+
+      The Company and its subsidiaries (together, the “Group”) are a major integrated consumer food and beverage Group in the
+      Middle East with leading market share in Saudi Arabia. It also operates in Egypt, Jordan and other Gulf Cooperation Council
+      (“GCC”) countries.
+
+      Dairy, Fruit Juices and related food business is operated under the “Almarai”, “Joosy Life”, “Beyti” and “Teeba” brand names.
+      All raw milk production, Dairy and Fruit Juice product processing and related food product manufacturing activities are
+      undertaken in Saudi Arabia, United Arab Emirates (“UAE”), Egypt and Jordan.
+
+      Dairy, Fruit Juices and related food business in Egypt and Jordan operates through International Dairy and Juice Limited
+      (“IDJ”), a joint venture with PepsiCo, in which the Company holds a controlling interest. The Group manages IDJ operations
+      through the following key subsidiaries:
+
+      Jordan
+      Teeba Investment for Developed Food Processing
+
+      Egypt
+      International Company for Agricultural Industries Projects (Beyti) (SAE)
+
+      Bakery products are manufactured and traded by Western Bakeries Company Limited and Modern Food Industries
+      Company Limited, under the brand names “L’usine” and “7 Days”, respectively.
+
+      Poultry products are manufactured and traded by Hail Agricultural Development Company under the “Alyoum” and
+      “AlBashayer” brand names.
+
+      Infant Nutrition products are manufactured by Almarai Baby Food Company Limited and traded by International Pediatric
+      Nutrition Company under “Nuralac” and “Evolac” brand names.
+
+      In territories where the Group has operations, final consumer packed products are distributed from manufacturing facilities
+      to local distribution centres by the Group’s long haul distribution fleet. The distribution centres in GCC countries are managed
+      through subsidiaries in UAE, Sultanate of Oman (“Oman”) and Kingdom of Bahrain (“Bahrain”) and an agency agreement in
+      Kuwait as follows:
+
+
+
+
+136
+
