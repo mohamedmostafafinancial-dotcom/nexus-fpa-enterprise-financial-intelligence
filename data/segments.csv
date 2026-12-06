@@ -1,0 +1,75 @@
+measure,segment,period,value_sar_000,classification,source_doc,source_ref,verification_status
+revenue_incl_intersegment,Dairy and Juice,FY2025,14723061,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+revenue_incl_intersegment,Bakery,FY2025,2789339,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+revenue_incl_intersegment,Poultry,FY2025,3927227,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+revenue_incl_intersegment,Other Activities,FY2025,1748254,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+revenue_incl_intersegment,Total,FY2025,23187881,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+third_party_revenue,Dairy and Juice,FY2025,14632844,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+third_party_revenue,Bakery,FY2025,2789339,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+third_party_revenue,Poultry,FY2025,3927229,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+third_party_revenue,Other Activities,FY2025,715464,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+third_party_revenue,Total,FY2025,22064876,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",verified-ties-to-IS
+depreciation_amortisation,Dairy and Juice,FY2025,-1420938,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+depreciation_amortisation,Bakery,FY2025,-202829,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+depreciation_amortisation,Poultry,FY2025,-669275,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+depreciation_amortisation,Other Activities,FY2025,-210976,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+depreciation_amortisation,Total,FY2025,-2504018,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+profit_for_year,Dairy and Juice,FY2025,1537705,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+profit_for_year,Bakery,FY2025,452073,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+profit_for_year,Poultry,FY2025,489600,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+profit_for_year,Other Activities,FY2025,-22705,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+profit_for_year,Total,FY2025,2456673,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",verified-ties-to-IS
+total_assets,Dairy and Juice,FY2025,22267954,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_assets,Bakery,FY2025,1866423,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_assets,Poultry,FY2025,11085005,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_assets,Other Activities,FY2025,4747516,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_assets,Total,FY2025,39966898,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",verified-ties-to-BS
+total_liabilities,Dairy and Juice,FY2025,13200048,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_liabilities,Bakery,FY2025,381699,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_liabilities,Poultry,FY2025,5139800,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_liabilities,Other Activities,FY2025,718115,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",extracted-single-source
+total_liabilities,Total,FY2025,19439662,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting",verified-ties-to-BS
+revenue_incl_intersegment,Dairy and Juice,FY2024,14094150,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+revenue_incl_intersegment,Bakery,FY2024,2661579,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+revenue_incl_intersegment,Poultry,FY2024,3794209,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+revenue_incl_intersegment,Other Activities,FY2024,1493041,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+revenue_incl_intersegment,Total,FY2024,22042979,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+third_party_revenue,Dairy and Juice,FY2024,14007348,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+third_party_revenue,Bakery,FY2024,2661579,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+third_party_revenue,Poultry,FY2024,3794209,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+third_party_revenue,Other Activities,FY2024,516376,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+third_party_revenue,Total,FY2024,20979512,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",verified-ties-to-IS
+depreciation_amortisation,Dairy and Juice,FY2024,-1418049,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+depreciation_amortisation,Bakery,FY2024,-233945,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+depreciation_amortisation,Poultry,FY2024,-611069,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+depreciation_amortisation,Other Activities,FY2024,-176813,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+depreciation_amortisation,Total,FY2024,-2439876,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+profit_for_year,Dairy and Juice,FY2024,1489538,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+profit_for_year,Bakery,FY2024,403325,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+profit_for_year,Poultry,FY2024,485782,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+profit_for_year,Other Activities,FY2024,-64978,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+profit_for_year,Total,FY2024,2313667,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",verified-ties-to-IS
+total_assets,Dairy and Juice,FY2024,21120578,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_assets,Bakery,FY2024,1982800,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_assets,Poultry,FY2024,9074896,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_assets,Other Activities,FY2024,3389686,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_assets,Total,FY2024,35567960,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",verified-ties-to-BS
+total_liabilities,Dairy and Juice,FY2024,12799436,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_liabilities,Bakery,FY2024,427890,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_liabilities,Poultry,FY2024,2886540,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_liabilities,Other Activities,FY2024,662962,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",extracted-single-source
+total_liabilities,Total,FY2024,16776828,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 Segment Reporting (comparative)",verified-ties-to-BS
+geo_revenue,Saudi Arabia,FY2025,14578333,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue",extracted-single-source
+geo_revenue,Other GCC Countries,FY2025,4547824,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue",extracted-single-source
+geo_revenue,Other Countries,FY2025,2938719,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue",extracted-single-source
+geo_revenue,Total,FY2025,22064876,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue",verified-ties-to-IS
+geo_revenue,Saudi Arabia,FY2024,13904171,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue (comparative)",extracted-single-source
+geo_revenue,Other GCC Countries,FY2024,4282610,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue (comparative)",extracted-single-source
+geo_revenue,Other Countries,FY2024,2792731,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue (comparative)",extracted-single-source
+geo_revenue,Total,FY2024,20979512,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic revenue (comparative)",verified-ties-to-IS
+geo_noncurrent_assets,Saudi Arabia,FY2025,26983475,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic non-current assets",extracted-single-source
+geo_noncurrent_assets,Other GCC Countries,FY2025,1048168,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic non-current assets",extracted-single-source
+geo_noncurrent_assets,Other Countries,FY2025,2494230,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic non-current assets",extracted-single-source
+geo_noncurrent_assets,Saudi Arabia,FY2024,23476658,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic non-current assets (comparative)",extracted-single-source
+geo_noncurrent_assets,Other GCC Countries,FY2024,889781,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic non-current assets (comparative)",extracted-single-source
+geo_noncurrent_assets,Other Countries,FY2024,2385661,ACTUAL,Almarai_AR2025_Full_EN.pdf,"Note 33 geographic non-current assets (comparative)",extracted-single-source
